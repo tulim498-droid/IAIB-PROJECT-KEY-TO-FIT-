@@ -1,0 +1,6 @@
+{
+  "name": "Key To Fit",
+  "description": "Turn sitting time into daily movement with weekly goal tracking, smart prompts, an interactive workout timer, optical pulse checks, and a colorful rhythm movement game.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
